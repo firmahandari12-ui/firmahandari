@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Undangan Pernikahan Reza & Nabila</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body, html {
+      margin: 0; padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: #4B2E2E; color: #fff;
+      overflow-x: hidden;
+    }
+    /* Cover */
+    #cover {
+      position: fixed;
+      inset: 0;
+      background: url('https://i.ibb.co/8NHc5nJ/clouds.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 1000;
+      transition: opacity 1s ease;
+    }
+    #cover h1 {
+      font-family: "Playfair Display", serif;
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #fff;
+      text-align: center;
+      text-shadow: 0 2
